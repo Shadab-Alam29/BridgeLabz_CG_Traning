@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class Question5 {
+public class ThreeFactorLoanApprovalRiskTierScreener {
     public static void main(String[] args) {
 
         Scanner sc = new Scanner(System.in);
