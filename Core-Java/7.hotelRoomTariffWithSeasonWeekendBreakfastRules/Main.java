@@ -1,4 +1,4 @@
-import java.util.*;
+
 public class Main {
     public static void main(String[] args) {
 
@@ -23,22 +23,22 @@ public class Main {
         }
 
         if (peakSeason) {
-            baseRate = baseRate + (baseRate * 0.25);
+            baseRate = baseRate * 1.25;
         }
 
         double nightlyRate = baseRate;
 
         if (weekend) {
-            nightlyRate = nightlyRate + 500;
+            nightlyRate += 500;
         }
 
         if (breakfast) {
-            nightlyRate = nightlyRate + 350;
+            nightlyRate += 350;
         }
 
         double totalBill = nightlyRate * nights;
 
         System.out.printf("Nightly Rate : Rs %.2f%n", nightlyRate);
-        System.out.printf("%d-Night Total: Rs %.2f", nights, totalBill);
+        System.out.printf("%d-Night Total: Rs %.2f%n", nights, totalBill);
     }
 }
