@@ -1,3 +1,4 @@
+package ThreeFactorLoanApprovalRisk;
 import java.util.Scanner;
 
 public class ThreeFactorLoanApprovalRiskTierScreener {
