@@ -1,3 +1,4 @@
+package ClockAngleCalculator;
 import java.util.*;
 public class Main {
     public static void main(String[] args) {
@@ -17,5 +18,7 @@ public class Main {
         }
 
         System.out.println("Smaller Hand Angle at " + hour + ":" + minute + " -> " + angle + " degrees");
+   
+        sc.close();
     }
 }

@@ -22,5 +22,6 @@ public class Main {
         } else {
             System.out.println("Delete => No");
         }
+        sc.close();
     }
 }

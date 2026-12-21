@@ -43,5 +43,6 @@ public class Main {
             System.out.println("Zones Overlap: No");
             System.out.println("Overlap Area: 0 sq.m.");
         }
+        sc.close();
     }
 }

@@ -40,5 +40,6 @@ public class Main {
         System.out.println("10-Point Score: " + score);
         System.out.println("Academic Standing: " + standing);
 
+        sc.close();
     }
 }

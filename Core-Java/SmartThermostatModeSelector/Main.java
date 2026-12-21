@@ -35,7 +35,9 @@ public class Main {
 
         } else {
             System.out.println("Invalid season input.");
-            return;
         }
+
+        sc.close();
+            return ;
     }
 }

@@ -32,5 +32,6 @@ public class Main {
         System.out.println("Levy: Rs " + levy);
         System.out.println("Total Bill: Rs " + total);
 
+        sc.close();
     }
 }
