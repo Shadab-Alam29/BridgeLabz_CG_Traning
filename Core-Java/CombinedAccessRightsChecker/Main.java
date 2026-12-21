@@ -5,8 +5,7 @@ public class Main {
         Scanner sc = new Scanner(System.in);
 
         System.out.print("Enter a number between 1 to 7: ");
-        int code = sc.nextInt(); // Create an instance of the CombinedAccessRightsChecker
-        
+        int code = sc.nextInt(); 
         System.out.println("code: " + code );
         if ( (code & 1 ) != 0){
             System.out.println("View => Yes");
@@ -24,5 +23,4 @@ public class Main {
             System.out.println("Delete => No");
         }
     }
-    
 }
