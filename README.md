@@ -1,12 +1,13 @@
-#  BridgeLabz Training – Core Java
-Pre-joining training assignments, coding exercises, and projects from BridgeLabz
+# BridgeLabz Training – Core Java
+
+Pre-joining training assignments, coding exercises, and projects from BridgeLabz.
 
 ![Java](https://img.shields.io/badge/Language-Java-orange)
 ![JDK](https://img.shields.io/badge/JDK-23-red)
 ![IDE](https://img.shields.io/badge/IDE-VS%20Code-blue)
 ![Status](https://img.shields.io/badge/Training-In%20Progress-success)
 
-##  About This Repository
+## About This Repository
 
 Welcome to my **Core Java Training Repository**, maintained as part of my technical training journey with **BridgeLabz**.
 
@@ -35,7 +36,7 @@ The training focuses on strengthening programming fundamentals, developing logic
 
 ## Assignments & Practice
 
-Below is the list of all assignment folders currently available in this repository.
+Below is the list of assignment folders currently available in this repository.
 
 | No. | Assignment / Folder | Concepts |
 |---|---|---|
@@ -43,10 +44,15 @@ Below is the list of all assignment folders currently available in this reposito
 | 2 | [AnnualTaxCalculator](AnnualTaxCalculator/) | Tax Calculation, Conditional Logic |
 | 3 | [CalendarNextDayCalculator](CalendarNextDayCalculator/) | Date Logic, Calendar Validation |
 | 4 | [ClockAngleCalculator](ClockAngleCalculator/) | Mathematical Operations, Time Calculations |
-| 5 | [FreightCargoCalculator](FreightCargoCalculator/) | Conditional Logic, Cargo Calculations |
-| 6 | [QuadraticEquationRootsNature,ValueFinder](QuadraticEquationRootsNature,ValueFinder/) | Mathematical Operations, Discriminants |
-| 7 | [ThreeFactorLoanApprovalRisk](ThreeFactorLoanApprovalRisk/) | Conditional Statements, Decision Making |
-| 8 | [WarehouseFourCornerOverlapRectangleChecker](WarehouseFourCornerOverlapRectangleChecker/) | Geometry, Rectangle Overlap |
+| 5 | [CombinedAccessRightsChecker](CombinedAccessRightsChecker/) | Conditional Statements, Access Control |
+| 6 | [ExactChangeCoinNoteMinimumBreakdown](ExactChangeCoinNoteMinimumBreakdown/) | Loops, Arithmetic Operations, Greedy Approach |
+| 7 | [FreightCargoCalculator](FreightCargoCalculator/) | Conditional Logic, Cargo Calculations |
+| 8 | [QuadraticEquationRootsNature,ValueFinder](QuadraticEquationRootsNature,ValueFinder/) | Mathematical Operations, Discriminants |
+| 9 | [SmartThermostatModeSelector](SmartThermostatModeSelector/) | Conditional Statements, Decision Making |
+| 10 | [ThreeFactorLoanApprovalRisk](ThreeFactorLoanApprovalRisk/) | Conditional Statements, Decision Making |
+| 11 | [UniversityEndingScoreHonorsStandingConverter](UniversityEndingScoreHonorsStandingConverter/) | Grade Calculation, Conditional Logic |
+| 12 | [WarehouseFourCornerOverlapRectangleChecker](WarehouseFourCornerOverlapRectangleChecker/) | Geometry, Rectangle Overlap |
+| 13 | [WaterSupplyMeterTieredCommercialBill](WaterSupplyMeterTieredCommercialBill/) | Billing Logic, Conditional Statements |
 
 ## Core Java Learning Areas
 
@@ -67,17 +73,25 @@ Throughout this training, I am focusing on:
 ```text
 Core-Java/
 │
+├── .vscode/
+│
 ├── 7.hotelRoomTariffWithSeasonWeekendBreakfastRules/
 ├── AnnualTaxCalculator/
 ├── CalendarNextDayCalculator/
 ├── ClockAngleCalculator/
+├── CombinedAccessRightsChecker/
+├── ExactChangeCoinNoteMinimumBreakdown/
 ├── FreightCargoCalculator/
 ├── QuadraticEquationRootsNature,ValueFinder/
+├── SmartThermostatModeSelector/
 ├── ThreeFactorLoanApprovalRisk/
+├── UniversityEndingScoreHonorsStandingConverter/
 ├── WarehouseFourCornerOverlapRectangleChecker/
+├── WaterSupplyMeterTieredCommercialBill/
 │
 └── README.md
 ```
+
 Each assignment is maintained in a separate folder with its respective Java implementation.
 
 *This section will be updated as I progress through the training program.*
@@ -90,6 +104,7 @@ B.Tech – Computer Science and Engineering
 
 - GitHub: [Shadab-Alam29](https://github.com/Shadab-Alam29)
 - Training Organization: [BridgeLabz](https://www.bridgelabz.com/)
+
 This repository represents my continuous learning, coding practice, and technical growth during the BridgeLabz training program.
 
 **Learning by doing. Improving with every assignment.**
