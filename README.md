@@ -53,6 +53,8 @@ Below is the list of assignment folders currently available in this repository.
 | 11 | [UniversityEndingScoreHonorsStandingConverter](UniversityEndingScoreHonorsStandingConverter/) | Grade Calculation, Conditional Logic |
 | 12 | [WarehouseFourCornerOverlapRectangleChecker](WarehouseFourCornerOverlapRectangleChecker/) | Geometry, Rectangle Overlap |
 | 13 | [WaterSupplyMeterTieredCommercialBill](WaterSupplyMeterTieredCommercialBill/) | Billing Logic, Conditional Statements |
+| 14 | [TrainArrivalTimeCalculator](TrainArrivalTimeCalculator/) | Time Calculation, Conditional Logic |
+| 15 | [ParcelDeliveryPriorityLaneScoreAssigner](ParcelDeliveryPriorityLaneScoreAssigner/) | Conditional Statements, Priority Scoring |
 
 ## Core Java Learning Areas
 
@@ -82,9 +84,11 @@ Core-Java/
 ├── CombinedAccessRightsChecker/
 ├── ExactChangeCoinNoteMinimumBreakdown/
 ├── FreightCargoCalculator/
+├── ParcelDeliveryPriorityLaneScoreAssigner/
 ├── QuadraticEquationRootsNature,ValueFinder/
 ├── SmartThermostatModeSelector/
 ├── ThreeFactorLoanApprovalRisk/
+├── TrainArrivalTimeCalculator/
 ├── UniversityEndingScoreHonorsStandingConverter/
 ├── WarehouseFourCornerOverlapRectangleChecker/
 ├── WaterSupplyMeterTieredCommercialBill/
