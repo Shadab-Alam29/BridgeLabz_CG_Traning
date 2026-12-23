@@ -1,4 +1,4 @@
-package ExactChangeCoinNoteMinimumBreakdown;
+package L1_Questions.ExactChangeCoinNoteMinimumBreakdown;
 
 import java.util.Scanner;
 

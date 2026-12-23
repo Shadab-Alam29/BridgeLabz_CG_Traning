@@ -1,5 +1,4 @@
-package AnnualTaxCalculator;
-
+package L1_Questions.AnnualTaxCalculator;
 import java.util.Scanner;
 public class Main {
     public static void main(String[] args) {

@@ -1,5 +1,5 @@
 
-package WarehouseFourCornerOverlapRectangleChecker;
+package L1_Questions.WarehouseFourCornerOverlapRectangleChecker;
 
 import java.util.*;
 public class Main {

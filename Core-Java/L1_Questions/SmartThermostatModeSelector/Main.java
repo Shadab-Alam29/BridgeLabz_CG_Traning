@@ -1,4 +1,4 @@
-package SmartThermostatModeSelector;
+package L1_Questions.SmartThermostatModeSelector;
 import java.util.Scanner;
 
 public class Main {

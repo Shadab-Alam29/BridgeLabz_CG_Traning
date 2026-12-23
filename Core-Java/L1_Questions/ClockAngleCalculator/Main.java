@@ -1,4 +1,4 @@
-package ClockAngleCalculator;
+package L1_Questions.ClockAngleCalculator;
 import java.util.*;
 public class Main {
     public static void main(String[] args) {

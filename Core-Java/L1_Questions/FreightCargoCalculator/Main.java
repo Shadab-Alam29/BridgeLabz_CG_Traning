@@ -1,4 +1,4 @@
-package FreightCargoCalculator;
+package L1_Questions.FreightCargoCalculator;
 import java.util.Scanner;
 public class Main {
     public static void main(String[] args) {

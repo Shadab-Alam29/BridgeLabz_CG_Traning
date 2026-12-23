@@ -1,4 +1,4 @@
-package WaterSupplyMeterTieredCommercialBill;
+package L1_Questions.WaterSupplyMeterTieredCommercialBill;
 import java.util.Scanner;
 
 public class Main {

@@ -1,4 +1,4 @@
-package CombinedAccessRightsChecker;
+package L1_Questions.CombinedAccessRightsChecker;
 import java.util.Scanner;
 public class Main {
      static public void main(String[] args) {
