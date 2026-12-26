@@ -16,7 +16,7 @@ The objective is to strengthen Java fundamentals, improve logical thinking, and 
 The repository is organized into different learning levels:
 
 - **L1 Questions:** Java fundamentals, conditional statements, mathematical calculations, and basic problem-solving.
-- **L2 Questions:** Arrays, matrices, algorithms, and intermediate logical problem-solving.
+- **L2 Questions:** Arrays, matrices, patterns, algorithms, number theory, and intermediate logical problem-solving.
 
 Each question is maintained in its own folder with its respective Java implementation.
 
@@ -74,6 +74,9 @@ Each question is maintained in its own folder with its respective Java implement
 | 6 | MatrixZeroingWithoutCascade | 2D Arrays, Matrix Manipulation |
 | 7 | NumberLineLongestConsecutiveRunSpotter | Arrays, Consecutive Sequences |
 | 8 | StockPriceSingleBuyThenSellBestprofit | Arrays, Greedy Algorithm |
+| 9 | HollowSymmetricalDiamondStarFramePrinter | Patterns, Nested Loops |
+| 10 | NumberFactorizationPrimeBuildingBlocksPrinter | Prime Factors, Number Theory, Loops |
+| 11 | BankDepositBatchMultiRuleFilterWithEarlyAbort | Arrays, Continue, Break, Conditional Logic |
 
 ## Core Java Learning Areas
 
@@ -87,6 +90,8 @@ Throughout this training, I am focusing on:
 - Arrays and 2D Arrays
 - Mathematical and Logical Problems
 - Matrix Operations and Traversal
+- Pattern Programming
+- Prime Numbers and Number Theory
 - Searching and Sorting
 - Greedy Algorithms
 - Kadane's Algorithm
@@ -124,7 +129,10 @@ Core-Java/
 │   ├── DailyProfitBestUnbrokenStreakTotal/
 │   ├── MatrixZeroingWithoutCascade/
 │   ├── NumberLineLongestConsecutiveRunSpotter/
-│   └── StockPriceSingleBuyThenSellBestprofit/
+│   ├── StockPriceSingleBuyThenSellBestprofit/
+│   ├── HollowSymmetricalDiamondStarFramePrinter/
+│   ├── NumberFactorizationPrimeBuildingBlocksPrinter/
+│   └── BankDepositBatchMultiRuleFilterWithEarlyAbort/
 │
 └── README.md
 ```
@@ -135,11 +143,11 @@ Core-Java/
 
 **Shadab Alam**
 
-B.Tech – Computer Science and Engineering
+**B.Tech – Computer Science and Engineering**
 
-- GitHub: [Shadab-Alam29](https://github.com/Shadab-Alam29)
-- Training Organization: [BridgeLabz](https://www.bridgelabz.com/)
+- **GitHub:** [Shadab-Alam29](https://github.com/Shadab-Alam29)
+- **Training Organization:** [BridgeLabz](https://www.bridgelabz.com/)
 
-This repository represents my continuous learning, coding practice, and technical growth during the BridgeLabz training program.
+**This repository represents my continuous learning, coding practice, and technical growth during the BridgeLabz training program.**
 
 **Learning by doing. Improving with every assignment.**
